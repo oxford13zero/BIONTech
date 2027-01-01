@@ -2,6 +2,8 @@
 <html lang="en" style="scroll-behavior:smooth;">
 <head>
   <meta charset="utf-8" />
+  <!-- Idioma automático (navegador, luego país); compartido con /app -->
+  <script src="/lang-detect.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BION Technologies Corp — Trusted AI Control</title>
 
@@ -1635,9 +1637,10 @@ function vrSelect(i) {
 
 document.addEventListener('DOMContentLoaded', function(){ vrSelect(0); });
 
-let currentLang = localStorage.getItem('bion_lang') || 'en';
+// Idioma: elección guardada, o el detectado (navegador primero, luego país). Ver /lang-detect.js
+let currentLang = window.BionLang ? BionLang.initial() : (localStorage.getItem('bion_lang') || 'en');
 
-function applyLang(lang) {
+function applyLang(lang, save = true) {
   const t = translations[lang];
 
   // Text content
@@ -1656,7 +1659,7 @@ function applyLang(lang) {
   document.getElementById('langBtn').textContent = lang === 'en' ? 'ES' : 'EN';
   document.documentElement.lang = lang;
 
-  localStorage.setItem('bion_lang', lang);
+  if (save) { try { localStorage.setItem('bion_lang', lang); } catch (e) {} }
   currentLang = lang;
   vrSelect(0);
 }
@@ -1666,7 +1669,9 @@ function toggleLang() {
 }
 
 // Apply on load
-applyLang(currentLang);
+// Se muestra de inmediato; si hay que consultar el país, se corrige al llegar la respuesta
+applyLang(currentLang, false);
+if (window.BionLang) BionLang.resolve(function (lang) { applyLang(lang, true); });
 </script>
 
 <!-- ── Parallax bridge ───────────────────────────────────────── -->

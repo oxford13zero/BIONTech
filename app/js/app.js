@@ -863,8 +863,10 @@ window.addEventListener('hashchange', () => {
   render(); window.scrollTo(0, 0);
 });
 
-setLang(LANG);
+setLang(LANG, false);
 S.user = loadSession();
 if (S.user) initDivision();
 render();
 if (S.user) { loadData(); loadNav(); }
+// Primera visita: si el idioma depende del país, se corrige al llegar la respuesta
+if (window.BionLang) BionLang.resolve(lang => { const changed = lang !== LANG; setLang(lang); if (changed) render(); });

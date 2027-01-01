@@ -2098,17 +2098,18 @@ const I18N = {
   }
 };
 
+// Idioma: elección guardada (compartida con el sitio), o el detectado. Ver /lang-detect.js
 let LANG = (() => {
-  try { return localStorage.getItem('bion_app_lang') || 'es'; } catch (e) { return 'es'; }
+  try { return window.BionLang ? BionLang.initial() : (localStorage.getItem('bion_lang') || 'es'); } catch (e) { return 'es'; }
 })();
 
 function t(key) {
   return (I18N[LANG] && I18N[LANG][key]) || I18N.es[key] || key;
 }
 
-function setLang(lang) {
+function setLang(lang, save = true) {
   LANG = lang === 'en' ? 'en' : 'es';
-  try { localStorage.setItem('bion_app_lang', LANG); } catch (e) {}
+  if (save) { try { localStorage.setItem('bion_lang', LANG); } catch (e) {} }
   document.documentElement.lang = LANG;
 }
 
