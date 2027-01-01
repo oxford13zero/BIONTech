@@ -1203,10 +1203,10 @@
 
           <!-- Luis -->
           <article class="team-member reveal delay-2">
-            <img class="team-photo" src="Fotoportafolio55.png" alt="Luis Eduardo Reinoso Pino">
+            <img class="team-photo" src="Fotoportafolio55.png" alt="Mark Louis" data-i18n-alt="luis_alt">
             <div class="team-body">
               <div class="team-name">
-                <b>Luis Reinoso</b>
+                <b data-i18n="luis_name">Mark Louis</b>
                 <div class="team-position" data-i18n="luis_pos">Director of AI Management</div>
                 <div class="team-background"><b data-i18n="luis_bg">Master in Industrial Engineering</b></div>
               </div>
@@ -1438,6 +1438,8 @@ const translations = {
     luis_pos:          "Director of AI Management",
     luis_bg:           "Master in Industrial Engineering",
     luis_bio:          "AI governance consultant with deep experience in innovation management, technology transfer, and responsible use of advanced technologies. Led and advised digital transformation and technology intelligence initiatives for universities, private organizations, and public institutions.",
+    luis_name:         "Mark Louis",
+    luis_alt:          "Mark Louis",
     rodo_pos:          "Director of Learning & AI Adoption",
     rodo_bg:           "MSc in Educational Psychology",
     rodo_bio:          "Leads adoption enablement and practical learning so teams use AI confidently without creating unnecessary risk.",
@@ -1559,6 +1561,8 @@ const translations = {
     luis_pos:          "Director de Gestión de IA",
     luis_bg:           "Máster en Ingeniería Industrial",
     luis_bio:          "Consultor de gobernanza de IA con profunda experiencia en gestión de la innovación, transferencia tecnológica y uso responsable de tecnologías avanzadas. Lideró y asesoró iniciativas de transformación digital e inteligencia tecnológica para universidades, organizaciones privadas e instituciones públicas.",
+    luis_name:         "Luis Reinoso",
+    luis_alt:          "Luis Eduardo Reinoso Pino",
     rodo_pos:          "Director de Aprendizaje y Adopción de IA",
     rodo_bg:           "Máster en Psicología Educativa",
     rodo_bio:          "Lidera la habilitación de adopción y el aprendizaje práctico para que los equipos usen la IA con confianza sin generar riesgos innecesarios.",
@@ -1653,6 +1657,12 @@ function applyLang(lang, save = true) {
   document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
     const key = el.getAttribute('data-i18n-placeholder');
     if (t[key] !== undefined) el.setAttribute('placeholder', t[key]);
+  });
+
+  // Texto alternativo de imágenes
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+    const key = el.getAttribute('data-i18n-alt');
+    if (t[key] !== undefined) el.setAttribute('alt', t[key]);
   });
 
   // Toggle button label & html lang attribute
