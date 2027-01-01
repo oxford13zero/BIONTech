@@ -459,6 +459,7 @@
 
     .panel-text{ max-width:70ch; }
 
+    @media (max-width: 760px){ .ind-grid{ grid-template-columns:1fr !important; } }
     .contact-meta{
       margin-top:12px;
       font-size:15px;
@@ -1018,7 +1019,7 @@
         <div style="border:1px solid rgba(244,195,139,.35);border-radius:16px;background:#071120;padding:18px 28px;display:inline-block;margin:8px 40px 0;">
           <div style="display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;">
             
-            <p style="font-size:17px;font-weight:5500;color:#F4C38B;margin:0;line-height:1.5;text-align:left;" data-i18n="hero_cta_text">One platform. Live inventory, automatic regulatory alerts, and full compliance visibility — across every mine site.</p>
+            <p style="font-size:17px;font-weight:5500;color:#F4C38B;margin:0;line-height:1.5;text-align:left;" data-i18n="hero_cta_text">One platform. Live inventory, automatic regulatory alerts, and full compliance visibility — across every site, from mine to mill.</p>
           </div>
         </div>
         <br>
@@ -1081,8 +1082,8 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:48px;padding-bottom:48px;border-bottom:1px solid #1B3560;">
         <div>
           <p style="font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#E24B4A;margin:0 0 10px;" data-i18n="aiorg_label">AI for your org</p>
-          <h2 style="font-size:20px;font-weight:700;color:#EAF0FF;margin:0 0 16px;line-height:1.35;" data-i18n="aiorg_title">AI is running in your mine. The risk is real. The control starts here.</h2>
-          <p style="font-size:13px;color:#8899CC;margin:0;line-height:1.7;max-width:100%;" data-i18n="aiorg_body">AI is already running across your mine sites — in geology, planning, HSE, and finance — often without inventory, oversight, or clear rules. Engineers and operators use AI to analyze production reports, summarize safety incidents, and process critical operational data — without realizing the risks they are creating.<br><br>Our AI Governance Module maps every AI system in use, triggers alerts when new regulations apply, and gives your leadership the visibility to act before risks become incidents.</p>
+          <h2 style="font-size:20px;font-weight:700;color:#EAF0FF;margin:0 0 16px;line-height:1.35;" data-i18n="aiorg_title">AI is running in your operation. The risk is real. The control starts here.</h2>
+          <p style="font-size:13px;color:#8899CC;margin:0;line-height:1.7;max-width:100%;" data-i18n="aiorg_body">AI is already running across your mine sites, mills and plants — in production, maintenance, quality, planning, safety, and finance — often without inventory, oversight, or clear rules. Engineers and operators use AI to analyze production reports, summarize safety incidents, and process critical operational data — without realizing the risks they are creating.<br><br>Our AI Governance Module maps every AI system in use, triggers alerts when new regulations apply, and gives your leadership the visibility to act before risks become incidents.</p>
         </div>
         <div style="background:#0F1B33;border-radius:14px;padding:24px;border:1px solid #1B3560;">
           <p style="font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#5A7299;margin:0 0 16px;">What's happening right now in your operation</p>
@@ -1132,10 +1133,26 @@
         <div>
           <p style="font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#F4C38B;margin:0 0 10px;" data-i18n="gov_label">AI Governance Program</p>
           <h2 style="font-size:20px;font-weight:700;color:#EAF0FF;margin:0 0 16px;line-height:1.35;" data-i18n="gov_title">AI GOVERNANCE PROGRAM</h2>
-          <p style="font-size:13px;color:#8899CC;margin:0;line-height:1.7;max-width:100%;" data-i18n="gov_body">Our platform centralizes your entire AI inventory — classifying systems by risk, tracking compliance status, and alerting your team when legislation changes or a system needs attention. We implement the framework, train your people, and leave you in full control. Built for mining companies where European clients and regulators are already asking for proof of AI governance.</p>
+          <p style="font-size:13px;color:#8899CC;margin:0;line-height:1.7;max-width:100%;" data-i18n="gov_body">Our platform centralizes your entire AI inventory — classifying systems by risk, tracking compliance status, and alerting your team when legislation changes or a system needs attention. We implement the framework, train your people, and leave you in full control. Built for industrial operations, from mines to sawmills, that need to show who controls their AI, which version is running, and what happens when it fails.</p>
         </div>
       </div>
 
+
+      <!-- Block 3: industries (mines and sawmills) -->
+      <div id="industries" style="margin-top:48px;padding-top:48px;border-top:1px solid #1B3560;">
+        <p style="font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#F4C38B;margin:0 0 10px;" data-i18n="ind_label">Where BION works</p>
+        <h2 style="font-size:20px;font-weight:700;color:#EAF0FF;margin:0 0 20px;line-height:1.35;" data-i18n="ind_title">From the mine to the mill: wherever AI runs the operation.</h2>
+        <div class="ind-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+        <div style="background:#0D1C33;border:1px solid #1B3560;border-top:3px solid #EF9F27;border-radius:14px;padding:22px 22px 20px;">
+          <h3 style="font-size:16px;font-weight:700;color:#EAF0FF;margin:0 0 10px;line-height:1.35;" data-i18n="ind_mine_title">For mines and processing plants</h3>
+          <p style="font-size:13px;color:#8899CC;margin:0;line-height:1.7;" data-i18n="ind_mine_body">AI may already be driving your haul trucks, dispatching your fleet, planning your pits and predicting equipment failures. BION keeps a record of each system, its version, its risk and its incidents, aligned with the EU AI Act, ISO 42001 and local rules such as SERNAGEOMIN.</p><div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;"><span style="font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(55,138,221,.15);border:1px solid rgba(55,138,221,.4);color:#85B7EB;font-weight:600;">SERNAGEOMIN</span></div>
+        </div>
+        <div style="background:#0D1C33;border:1px solid #1B3560;border-top:3px solid #5DCAA5;border-radius:14px;padding:22px 22px 20px;">
+          <h3 style="font-size:16px;font-weight:700;color:#EAF0FF;margin:0 0 10px;line-height:1.35;" data-i18n="ind_mill_title">For sawmills and wood products</h3>
+          <p style="font-size:13px;color:#8899CC;margin:0;line-height:1.7;" data-i18n="ind_mill_body">AI may already be grading your lumber, optimizing your cuts and predicting equipment failures. When a vendor updates the model, do you know what changed? BION keeps a record of each system, its version, its risk and its incidents.</p>
+        </div>
+        </div>
+      </div>
     </div>
     </section>
     </section>
@@ -1209,7 +1226,7 @@
                 <div class="team-background"><b data-i18n="rodo_bg">MSc in Educational Psychology</b></div>
               </div>
               <p class="team-bio" data-i18n="rodo_bio">
-                Resume Rodolfo — replace with your real team member later. Leads adoption enablement and practical learning
+                Leads adoption enablement and practical learning
                 so teams use AI confidently without creating unnecessary risk.
               </p>
             </div>
@@ -1257,13 +1274,12 @@
         <!-- Header -->
         <div style="text-align:center;margin-bottom:32px;">
           <p style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#F4C38B;margin:0 0 10px;" data-i18n="nav_contact">Contact</p>
-          <h2 style="font-size:24px;font-weight:700;color:#EAF0FF;margin:0 0 12px;line-height:1.35;" data-i18n="contact_left_title">La normativa de IA avanza más rápido que la mayoría de las organizaciones.</h2>
-          <p style="font-size:13px;color:#C2CDED;margin:0 0 16px;max-width:100%;" data-i18n="contact_form_sub">Empieza antes de que te lo pidan.</p>
+          <h2 style="font-size:24px;font-weight:700;color:#EAF0FF;margin:0 0 12px;line-height:1.35;" data-i18n="contact_left_title">AI regulation is moving faster than most organizations.</h2>
+          <p style="font-size:13px;color:#C2CDED;margin:0 0 16px;max-width:100%;" data-i18n="contact_form_sub">Tell us what you're trying to achieve. We'll take it from there.</p>
           <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
-            <span style="font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(93,202,165,.15);border:1px solid rgba(93,202,165,.4);color:#5DCAA5;font-weight:600;">EU AI Act</span>
-            <span style="font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(55,138,221,.15);border:1px solid rgba(55,138,221,.4);color:#85B7EB;font-weight:600;">SERNAGEOMIN</span>
-            <span style="font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(244,195,139,.15);border:1px solid rgba(244,195,139,.4);color:#F4C38B;font-weight:600;">ISO 42001</span>
             <span style="font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(212,83,126,.15);border:1px solid rgba(212,83,126,.4);color:#ED93B1;font-weight:600;">NIST AI RMF</span>
+            <span style="font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(244,195,139,.15);border:1px solid rgba(244,195,139,.4);color:#F4C38B;font-weight:600;">ISO 42001</span>
+            <span style="font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(93,202,165,.15);border:1px solid rgba(93,202,165,.4);color:#5DCAA5;font-weight:600;">EU AI Act</span>
           </div>
         </div>
 
@@ -1271,40 +1287,40 @@
         <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:32px;">
           <div style="background:rgba(0,0,0,.2);border-radius:12px;padding:16px;text-align:center;">
             <p style="font-size:26px;font-weight:800;color:#5DCAA5;margin:0 0 4px;">24h</p>
-            <p style="font-size:11px;color:#8BB4D4;margin:0;" data-i18n="trust_stat1">tiempo de respuesta</p>
+            <p style="font-size:11px;color:#8BB4D4;margin:0;" data-i18n="trust_stat1">response time</p>
           </div>
           <div style="background:rgba(0,0,0,.2);border-radius:12px;padding:16px;text-align:center;">
             <p style="font-size:26px;font-weight:800;color:#F4C38B;margin:0 0 4px;">100%</p>
-            <p style="font-size:11px;color:#8BB4D4;margin:0;" data-i18n="trust_stat2">sin spam, garantizado</p>
+            <p style="font-size:11px;color:#8BB4D4;margin:0;" data-i18n="trust_stat2">no spam, guaranteed</p>
           </div>
           <div style="background:rgba(0,0,0,.2);border-radius:12px;padding:16px;text-align:center;">
             <p style="font-size:26px;font-weight:800;color:#85B7EB;margin:0 0 4px;" data-i18n="trust_stat3_val">Free</p>
-            <p style="font-size:11px;color:#8BB4D4;margin:0;" data-i18n="trust_stat3">evaluación inicial</p>
+            <p style="font-size:11px;color:#8BB4D4;margin:0;" data-i18n="trust_stat3">initial assessment</p>
           </div>
         </div>
 
         <!-- Form -->
         <div style="max-width:480px;margin:0 auto;background:rgba(0,0,0,.2);border-radius:16px;padding:28px 32px;">
-          <p style="font-size:14px;font-weight:700;color:#EAF0FF;margin:0 0 4px;text-align:center;" data-i18n="contact_form_title">Solicita una evaluación de gobernanza</p>
+          <p style="font-size:14px;font-weight:700;color:#EAF0FF;margin:0 0 4px;text-align:center;" data-i18n="contact_form_title">Request an AI governance assessment</p>
           <p style="font-size:12px;color:#8BB4D4;margin:0 0 20px;text-align:center;">hello@biontech-ai.com · Portland, Oregon</p>
           <form action="https://formspree.io/f/xjkybgkw" method="POST">
             <div style="margin-bottom:12px;">
-              <label style="font-size:10px;font-weight:700;color:#8BB4D4;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:5px;" data-i18n="form_name">Nombre</label>
-              <input type="text" name="name" data-i18n-placeholder="form_name_ph" placeholder="Tu nombre" required style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;">
+              <label style="font-size:10px;font-weight:700;color:#8BB4D4;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:5px;" data-i18n="form_name">Name</label>
+              <input type="text" name="name" data-i18n-placeholder="form_name_ph" placeholder="Your name" required style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;">
             </div>
             <div style="margin-bottom:12px;">
               <label style="font-size:10px;font-weight:700;color:#8BB4D4;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:5px;" data-i18n="form_email">Email</label>
-              <input type="email" name="email" data-i18n-placeholder="form_email_ph" placeholder="nombre@empresa.com" required style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;">
+              <input type="email" name="email" data-i18n-placeholder="form_email_ph" placeholder="name@company.com" required style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;">
             </div>
             <div style="margin-bottom:12px;">
-              <label style="font-size:10px;font-weight:700;color:#8BB4D4;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:5px;" data-i18n="form_company">Empresa</label>
-              <input type="text" name="company" data-i18n-placeholder="form_company_ph" placeholder="Nombre de la empresa" style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;">
+              <label style="font-size:10px;font-weight:700;color:#8BB4D4;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:5px;" data-i18n="form_company">Company</label>
+              <input type="text" name="company" data-i18n-placeholder="form_company_ph" placeholder="Company name" style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;">
             </div>
             <div style="margin-bottom:16px;">
-              <label style="font-size:10px;font-weight:700;color:#8BB4D4;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:5px;" data-i18n="form_message">Mensaje</label>
-              <textarea name="message" data-i18n-placeholder="form_message_ph" placeholder="¿Cómo podemos ayudarte?" required style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;min-height:90px;resize:none;"></textarea>
+              <label style="font-size:10px;font-weight:700;color:#8BB4D4;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:5px;" data-i18n="form_message">Message</label>
+              <textarea name="message" data-i18n-placeholder="form_message_ph" placeholder="How can we help?" required style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;min-height:90px;resize:none;"></textarea>
             </div>
-            <button class="btn-primary" type="submit" style="width:100%;padding:13px;font-size:13px;" data-i18n="form_submit">Agendar una llamada de 30 minutos →</button>
+            <button class="btn-primary" type="submit" style="width:100%;padding:13px;font-size:13px;" data-i18n="form_submit">Book a 30-minute call →</button>
             <p style="font-size:11px;color:#4A7099;text-align:center;margin:10px 0 0;" data-i18n="form_note">Sin compromiso. Sin spam. Respondemos en 24h.</p>
           </form>
         </div>
@@ -1374,7 +1390,7 @@ const translations = {
     hero_question:     "how AI tools are used <br>across your company.",
     hero_label:        "AI Governance Module",
     hero_sub:          "Every uncontrolled AI tool is an open risk.",
-    hero_cta_text:     "One platform to inventory, monitor, and control every AI tool used in your organization. Real-time visibility, policy enforcement, and audit-ready reporting.",
+    hero_cta_text:     "One platform. Live inventory, automatic regulatory alerts, and full compliance visibility — across every site, from mine to mill.",
 
     btn_consulting:    "AI GOVERNANCE: CONSULTING & TRAINING",
     btn_privacy:       "PRIVACY AND DATA ASSESSMENT",
@@ -1396,12 +1412,18 @@ const translations = {
     card3_desc:        "Built for mining operations where a wrong AI decision can cost lives, contracts, and reputation.",
     card3_link:        "Talk to us →",
 
-    aiorg_title:       "AI is running in your mine. The risk is real. The control starts here.",
-    aiorg_body:        "AI is already running across your mine sites — in geology, planning, HSE, and finance — often without inventory, oversight, or clear rules. Engineers and operators use AI to analyze production reports, summarize safety incidents, and process critical operational data — without realizing the risks they are creating.<br><br>Our <b>AI Governance Module</b> maps every AI system in use, triggers alerts when new regulations apply, and gives your leadership the visibility to act before risks become incidents.",
+    aiorg_title:       "AI is running in your operation. The risk is real. The control starts here.",
+    aiorg_body:        "AI is already running across your mine sites, mills and plants — in production, maintenance, quality, planning, safety, and finance — often without inventory, oversight, or clear rules. Engineers and operators use AI to analyze production reports, summarize safety incidents, and process critical operational data — without realizing the risks they are creating.<br><br>Our <b>AI Governance Module</b> maps every AI system in use, triggers alerts when new regulations apply, and gives your leadership the visibility to act before risks become incidents.",
     aiorg_btn:         "AI WORKSHOPS",
 
     gov_title:         "AI GOVERNANCE PROGRAM",
-    gov_body:          "Our platform centralizes your entire AI inventory — classifying systems by risk, tracking compliance status, and alerting your team when legislation changes or a system needs attention. We implement the framework, train your people, and leave you in full control. Built for mining companies where European clients and regulators are already asking for proof of AI governance.",
+    gov_body:          "Our platform centralizes your entire AI inventory — classifying systems by risk, tracking compliance status, and alerting your team when legislation changes or a system needs attention. We implement the framework, train your people, and leave you in full control. Built for industrial operations, from mines to sawmills, that need to show who controls their AI, which version is running, and what happens when it fails.",
+    ind_label:         "Where BION works",
+    ind_title:         "From the mine to the mill: wherever AI runs the operation.",
+    ind_mine_title:    "For mines and processing plants",
+    ind_mine_body:     "AI may already be driving your haul trucks, dispatching your fleet, planning your pits and predicting equipment failures. BION keeps a record of each system, its version, its risk and its incidents, aligned with the EU AI Act, ISO 42001 and local rules such as SERNAGEOMIN.",
+    ind_mill_title:    "For sawmills and wood products",
+    ind_mill_body:     "AI may already be grading your lumber, optimizing your cuts and predicting equipment failures. When a vendor updates the model, do you know what changed? BION keeps a record of each system, its version, its risk and its incidents.",
     gov_btn:           "AI GOVERNANCE IMPLEMENTATION",
 
     team_title:        "Team",
@@ -1419,7 +1441,7 @@ const translations = {
     rodo_bio:          "Leads adoption enablement and practical learning so teams use AI confidently without creating unnecessary risk.",
 
     contact_left_title: "AI regulation is moving faster than most organizations.",
-    contact_form_title: "Contact us",
+    contact_form_title: "Request an AI governance assessment",
     contact_form_sub:   "Tell us what you're trying to achieve. We'll take it from there.",
     contact_left_body:  "We are a group of professionals working at the cutting edge of technology, based in Portland, Oregon — a city that hosts global leaders like Intel, Nike, and Columbia Sportswear. We help organizations adopt AI with clarity, responsibility, and control.",
     form_name:          "Name",
@@ -1435,7 +1457,7 @@ const translations = {
     trust_stat3_val:    "Free",
     trust_stat3:        "initial assessment",
     form_note:          "Please don't include sensitive personal data.",
-    form_submit:        "Send →"
+    form_submit:        "Book a 30-minute call →"
   },
 
   es: {
@@ -1489,7 +1511,7 @@ const translations = {
     hero_question:     "como las herramientas IA <br>se usan en tu empresa",
     hero_label:        "Módulo de Gobernanza de IA",
     hero_sub:          "Cada herramienta de IA sin control es un riesgo abierto.",
-    hero_cta_text:     "Una Plataforma inteligente que monitorea el inventario de todas las herramientas IA de su empresa. Visibilidad en tiempo real, notificaciones de nueva legislacion y reportes de auditoria.",
+    hero_cta_text:     "Una plataforma. Inventario en vivo, alertas regulatorias automáticas y visibilidad total del cumplimiento — en cada operación, desde la mina hasta el aserradero.",
 
     btn_consulting:    "GOBERNANZA DE IA: CONSULTORÍA Y CAPACITACIÓN",
     btn_privacy:       "EVALUACIÓN DE PRIVACIDAD Y DATOS",
@@ -1511,12 +1533,18 @@ const translations = {
     card3_desc:        "Diseñado para operaciones mineras donde una decisión de IA incorrecta puede costar vidas, contratos y reputación.",
     card3_link:        "Contáctanos →",
 
-    aiorg_title:       "La IA ya opera en tu mina. El riesgo es real. El control empieza aquí.",
-    aiorg_body:        "La IA ya opera en tus faenas — en geología, planificación, HSE y finanzas — muchas veces sin inventario, supervisión ni reglas claras. Ingenieros y operadores usan IA para analizar informes de producción, resumir incidentes de seguridad y procesar datos operacionales críticos — sin ser conscientes de los riesgos que están generando.<br><br>Nuestro <b>Módulo de Gobernanza de IA</b> mapea todos los sistemas de IA en uso, activa alertas cuando aplican nuevas regulaciones y entrega a tu dirección la visibilidad necesaria para actuar antes de que los riesgos se conviertan en incidentes.",
+    aiorg_title:       "La IA ya está en tu operación. El riesgo es real. El control empieza aquí.",
+    aiorg_body:        "La IA ya opera en tus faenas, aserraderos y plantas — en producción, mantenimiento, calidad, planificación, seguridad y finanzas — muchas veces sin inventario, supervisión ni reglas claras. Ingenieros y operadores usan IA para analizar informes de producción, resumir incidentes de seguridad y procesar datos operacionales críticos — sin ser conscientes de los riesgos que están generando.<br><br>Nuestro <b>Módulo de Gobernanza de IA</b> mapea todos los sistemas de IA en uso, activa alertas cuando aplican nuevas regulaciones y entrega a tu dirección la visibilidad necesaria para actuar antes de que los riesgos se conviertan en incidentes.",
     aiorg_btn:         "TALLERES DE IA",
 
     gov_title:         "PROGRAMA DE GOBERNANZA DE IA",
-    gov_body:          "Nuestra plataforma centraliza todo tu inventario de IA — clasificando sistemas por riesgo, haciendo seguimiento del estado de cumplimiento y alertando a tu equipo cuando cambia la legislación o un sistema requiere atención. Implementamos el marco, formamos a tu equipo y te dejamos con el control total. Construido para empresas mineras donde los clientes y reguladores europeos ya están exigiendo evidencia de gobernanza de IA.",
+    gov_body:          "Nuestra plataforma centraliza todo tu inventario de IA — clasificando sistemas por riesgo, haciendo seguimiento del estado de cumplimiento y alertando a tu equipo cuando cambia la legislación o un sistema requiere atención. Implementamos el marco, formamos a tu equipo y te dejamos con el control total. Construido para operaciones industriales, desde la minería hasta los aserraderos, que necesitan demostrar quién controla su IA, qué versión está funcionando y qué pasa cuando falla.",
+    ind_label:         "Dónde trabaja BION",
+    ind_title:         "De la mina al aserradero: donde la IA mueve la operación.",
+    ind_mine_title:    "Para minas y plantas de proceso",
+    ind_mine_body:     "Puede que la IA ya esté conduciendo tus camiones, despachando tu flota, planificando tus rajos y anticipando fallas de equipos. BION registra cada sistema, su versión, su riesgo y sus incidentes, alineado con el EU AI Act, la ISO 42001 y normas locales como SERNAGEOMIN.",
+    ind_mill_title:    "Para aserraderos y productos de madera",
+    ind_mill_body:     "Puede que la IA ya esté clasificando tu madera, optimizando tus cortes y anticipando fallas de equipos. Cuando el proveedor actualiza el modelo, ¿sabes qué cambió? BION registra cada sistema, su versión, su riesgo y sus incidentes.",
     gov_btn:           "IMPLEMENTACIÓN DE GOBERNANZA DE IA",
 
     team_title:        "Equipo",
@@ -1534,7 +1562,7 @@ const translations = {
     rodo_bio:          "Lidera la habilitación de adopción y el aprendizaje práctico para que los equipos usen la IA con confianza sin generar riesgos innecesarios.",
 
     contact_left_title: "La normativa de IA avanza más rápido que la mayoría de las organizaciones.",
-    contact_form_title: "Contáctanos",
+    contact_form_title: "Solicita una evaluación de gobernanza de IA",
     contact_form_sub:   "Cuéntanos qué quieres lograr. Nosotros nos encargamos del resto.",
     contact_left_body:  "Somos un grupo de profesionales que trabajan en la vanguardia de la tecnología, con sede en Portland, Oregón — una ciudad que alberga líeres globales como Intel, Nike y Columbia Sportswear. Ayudamos a las organizaciones a adoptar la IA con claridad, responsabilidad y control.",
     form_name:          "Nombre",
@@ -1550,7 +1578,7 @@ const translations = {
     trust_stat3_val:    "Gratis",
     trust_stat3:        "evaluación inicial",
     form_note:          "Por favor, no incluyas datos personales sensibles.",
-    form_submit:        "Enviar →"
+    form_submit:        "Agenda una llamada de 30 minutos →"
   }
 };
 
@@ -1560,12 +1588,12 @@ const VR_DATA = {
     {
       title: 'AI System Inventory & Visibility',
       color: '#ED93B1', border: '#D4537E',
-      body: 'Organizations — especially mining companies — have dozens of AI tools running across multiple sites with no central record of what they are, who approved them, or what they do. The platform gives every AI system a permanent, structured identity: code, vendor, version, risk level, responsible person, deployment location. Leadership can finally answer "what AI is running in our operation?" — which is the first question any regulator or auditor will ask.'
+      body: 'Industrial operations — mines, mills and plants — have dozens of AI tools running across multiple sites with no central record of what they are, who approved them, or what they do. The platform gives every AI system a permanent, structured identity: code, vendor, version, risk level, responsible person, deployment location. Leadership can finally answer "what AI is running in our operation?" — which is the first question any regulator or auditor will ask.'
     },
     {
       title: 'Regulatory Compliance Tracking & Alerts',
       color: '#EF9F27', border: '#EF9F27',
-      body: 'The legislation panel, compliance status per system, and the alert strip that fires when new laws apply to the company\'s country. For mining companies with European clients or investors, this is critical — the EU AI Act, SERNAGEOMIN, and emerging LATAM frameworks are moving fast. The platform watches for regulatory changes and flags which systems are affected, so the legal and compliance team acts before a violation occurs rather than after.'
+      body: 'The legislation panel, compliance status per system, and the alert strip that fires when new laws apply to the company\'s country. For operations with European clients or investors, this is critical — the EU AI Act, NIST AI RMF, ISO 42001 and emerging national frameworks are moving fast. The platform watches for regulatory changes and flags which systems are affected, so the legal and compliance team acts before a violation occurs rather than after.'
     },
     {
       title: 'Risk Classification & Governance Evidence',
@@ -1577,12 +1605,12 @@ const VR_DATA = {
     {
       title: 'Inventario y Visibilidad de Sistemas de IA',
       color: '#ED93B1', border: '#D4537E',
-      body: 'Las organizaciones — especialmente las mineras — tienen decenas de herramientas de IA funcionando en múltiples faenas sin un registro central de qué son, quién las aprobó o qué hacen. La plataforma da a cada sistema de IA una identidad permanente y estructurada: código, proveedor, versión, nivel de riesgo, responsable y ubicación de despliegue. La dirección puede finalmente responder "¿qué IA opera en nuestra faena?" — que es la primera pregunta que hará cualquier regulador o auditor.'
+      body: 'Las operaciones industriales — minas, aserraderos y plantas — tienen decenas de herramientas de IA funcionando en múltiples sitios sin un registro central de qué son, quién las aprobó o qué hacen. La plataforma da a cada sistema de IA una identidad permanente y estructurada: código, proveedor, versión, nivel de riesgo, responsable y ubicación de despliegue. La dirección puede finalmente responder "¿qué IA está funcionando en nuestra operación?" — que es la primera pregunta que hará cualquier regulador o auditor.'
     },
     {
       title: 'Seguimiento de Cumplimiento Regulatorio y Alertas',
       color: '#EF9F27', border: '#EF9F27',
-      body: 'El panel de legislación, el estado de cumplimiento por sistema y la franja de alertas que se activa cuando nuevas leyes aplican al país de la empresa. Para empresas mineras con clientes o inversores europeos, esto es crítico — la Ley de IA de la UE, SERNAGEOMIN y los marcos normativos LATAM emergentes avanzan rápido. La plataforma detecta cambios regulatorios y marca qué sistemas se ven afectados, para que el equipo legal actúe antes de que ocurra una infracción.'
+      body: 'El panel de legislación, el estado de cumplimiento por sistema y la franja de alertas que se activa cuando nuevas leyes aplican al país de la empresa. Para operaciones con clientes o inversores europeos, esto es crítico — la Ley de IA de la UE, el NIST AI RMF, la ISO 42001 y los marcos nacionales emergentes avanzan rápido. La plataforma detecta cambios regulatorios y marca qué sistemas se ven afectados, para que el equipo legal actúe antes de que ocurra una infracción.'
     },
     {
       title: 'Clasificación de Riesgo y Evidencia de Gobernanza',
