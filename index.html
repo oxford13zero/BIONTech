@@ -1036,9 +1036,9 @@
     <!-- VALIDATED REALITY -->
     <section class="home-cards active reveal" data-page="home" style="background:#06101E;padding:40px 28px;border-radius:0;">
       <div style="display:flex;flex-direction:column;align-items:center;width:100%;text-align:center;">
-        <p style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#F4C38B;margin:0 0 8px;" data-i18n="vr_label">Validated reality</p>
-        <h2 style="font-size:24px;font-weight:700;color:#EAF0FF;margin:0 0 6px;" data-i18n="vr_title">Benefits you. Not the vendors.</h2>
-        <p style="font-size:12px;color:#F4C38B;margin:0 0 32px;letter-spacing:.04em;text-transform:uppercase;opacity:.6;" data-i18n="vr_sub">All processes developed and controlled by an intelligent algorithm</p>
+        <p style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#F4C38B;margin:0 0 8px;" data-i18n="vr_label">Why it matters</p>
+        <h2 style="font-size:24px;font-weight:700;color:#EAF0FF;margin:0 0 6px;" data-i18n="vr_title">Built for operators, not vendors.</h2>
+        <p style="font-size:12px;color:#F4C38B;margin:0 0 32px;letter-spacing:.04em;text-transform:uppercase;opacity:.6;" data-i18n="vr_sub">Your people stay in control of every AI system.</p>
 
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:16px;width:100%;">
 
@@ -1104,7 +1104,7 @@
             </div>
             <div style="display:flex;align-items:flex-start;gap:12px;">
               <div style="width:8px;height:8px;border-radius:50%;background:#5DCAA5;flex-shrink:0;margin-top:4px;"></div>
-              <p style="font-size:13px;color:#C2CDED;margin:0;line-height:1.5;" data-i18n="risk4_full">Regulators and European clients already asking for governance proof</p>
+              <p style="font-size:13px;color:#C2CDED;margin:0;line-height:1.5;" data-i18n="risk4_full">Customers, insurers and auditors may ask how you control your AI. Be ready to show them.</p>
             </div>
           </div>
         </div>
@@ -1119,16 +1119,16 @@
               <p style="font-size:11px;color:#5A7299;margin:0;" data-i18n="stat1">sections per AI system</p>
             </div>
             <div style="background:#152A52;border-radius:10px;padding:18px;text-align:center;">
-              <p style="font-size:26px;font-weight:800;color:#5DCAA5;margin:0 0 4px;">EU</p>
-              <p style="font-size:11px;color:#5A7299;margin:0;" data-i18n="stat2">AI Act aligned</p>
+              <p style="font-size:26px;font-weight:800;color:#5DCAA5;margin:0 0 4px;" data-i18n="stat2_val">EU + ISO</p>
+              <p style="font-size:11px;color:#5A7299;margin:0;" data-i18n="stat2">designed to support EU AI Act and ISO 42001 requirements</p>
             </div>
             <div style="background:#152A52;border-radius:10px;padding:18px;text-align:center;">
-              <p style="font-size:26px;font-weight:800;color:#85B7EB;margin:0 0 4px;">Live</p>
-              <p style="font-size:11px;color:#5A7299;margin:0;" data-i18n="stat3">regulatory alerts</p>
+              <p style="font-size:26px;font-weight:800;color:#85B7EB;margin:0 0 4px;" data-i18n="stat3_val">Regulatory</p>
+              <p style="font-size:11px;color:#5A7299;margin:0;" data-i18n="stat3">tracking</p>
             </div>
             <div style="background:#152A52;border-radius:10px;padding:18px;text-align:center;">
-              <p style="font-size:26px;font-weight:800;color:#ED93B1;margin:0 0 4px;">Full</p>
-              <p style="font-size:11px;color:#5A7299;margin:0;" data-i18n="stat4">audit trail</p>
+              <p style="font-size:26px;font-weight:800;color:#ED93B1;margin:0 0 4px;" data-i18n="stat4_val">Model</p>
+              <p style="font-size:11px;color:#5A7299;margin:0;" data-i18n="stat4">and version history</p>
             </div>
           </div>
         </div>
@@ -1323,7 +1323,8 @@
               <textarea name="message" data-i18n-placeholder="form_message_ph" placeholder="How can we help?" required style="width:100%;padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#EAF0FF;font-size:13px;font-family:inherit;box-sizing:border-box;outline:none;min-height:90px;resize:none;"></textarea>
             </div>
             <button class="btn-primary" type="submit" style="width:100%;padding:13px;font-size:13px;" data-i18n="form_submit">Book a 30-minute call →</button>
-            <p style="font-size:11px;color:#4A7099;text-align:center;margin:10px 0 0;" data-i18n="form_note">Sin compromiso. Sin spam. Respondemos en 24h.</p>
+            <p style="font-size:12px;color:#8BB4D4;text-align:center;margin:10px 0 0;" data-i18n="form_trust">No commitment. No spam. We reply within 24 hours.</p>
+            <p style="font-size:11px;color:#4A7099;text-align:center;margin:4px 0 0;" data-i18n="form_note">Please don't include sensitive personal data.</p>
           </form>
         </div>
 
@@ -1369,14 +1370,17 @@ const translations = {
     risk1_full:        "Sensitive operational data leaving through unapproved AI tools",
     risk2_full:        "Critical decisions made with unvalidated AI outputs",
     risk3_full:        "No record of who approved which AI system or why",
-    risk4_full:        "Regulators and European clients already asking for governance proof",
+    risk4_full:        "Customers, insurers and auditors may ask how you control your AI. Be ready to show them.",
     stat1:             "sections per AI system",
-    stat2:             "AI Act aligned",
-    stat3:             "regulatory alerts",
-    stat4:             "audit trail",
-    vr_label:          "Validated reality",
-    vr_title:          "Benefits you. Not the vendors.",
-    vr_sub:            "All processes developed and controlled by an intelligent algorithm",
+    stat2:             "designed to support EU AI Act and ISO 42001 requirements",
+    stat3:             "tracking",
+    stat4:             "and version history",
+    stat4_val:         "Model",
+    stat3_val:         "Regulatory",
+    stat2_val:         "EU + ISO",
+    vr_label:          "Why it matters",
+    vr_title:          "Built for operators, not vendors.",
+    vr_sub:            "Your people stay in control of every AI system.",
     vr_card1:          "AI System Inventory & Visibility",
     vr_card2:          "Regulatory Compliance Tracking & Alerts",
     vr_card3:          "Risk Classification & Governance Evidence",
@@ -1461,6 +1465,7 @@ const translations = {
     trust_stat3_val:    "Free",
     trust_stat3:        "initial assessment",
     form_note:          "Please don't include sensitive personal data.",
+    form_trust:        "No commitment. No spam. We reply within 24 hours.",
     form_submit:        "Book a 30-minute call →"
   },
 
@@ -1492,14 +1497,17 @@ const translations = {
     risk1_full:        "Datos operacionales sensibles saliendo a través de herramientas de IA no aprobadas",
     risk2_full:        "Decisiones críticas tomadas con resultados de IA no validados",
     risk3_full:        "Sin registro de quién aprobó qué sistema de IA ni por qué",
-    risk4_full:        "Reguladores y clientes europeos ya exigen evidencia de gobernanza",
+    risk4_full:        "Clientes, aseguradoras y auditores pueden preguntar cómo controlas tu IA. Prepárate para mostrarlo.",
     stat1:             "secciones por sistema de IA",
-    stat2:             "alineado con la Ley de IA de la UE",
-    stat3:             "alertas regulatorias en tiempo real",
-    stat4:             "trazabilidad completa",
-    vr_label:          "Realidad validada",
-    vr_title:          "Te beneficia a ti. No a los proveedores.",
-    vr_sub:            "Todos los procesos desarrollados y controlados por un algoritmo inteligente",
+    stat2:             "diseñado para apoyar los requisitos del EU AI Act y la ISO 42001",
+    stat3:             "regulatorio",
+    stat4:             "de modelos y versiones",
+    stat4_val:         "Historial",
+    stat3_val:         "Seguimiento",
+    stat2_val:         "EU + ISO",
+    vr_label:          "Por qué importa",
+    vr_title:          "Hecho para quienes operan, no para los proveedores.",
+    vr_sub:            "Tus personas mantienen el control de cada sistema de IA.",
     vr_card1:          "Inventario y Visibilidad de Sistemas de IA",
     vr_card2:          "Seguimiento de Cumplimiento Regulatorio y Alertas",
     vr_card3:          "Clasificación de Riesgo y Evidencia de Gobernanza",
@@ -1584,6 +1592,7 @@ const translations = {
     trust_stat3_val:    "Gratis",
     trust_stat3:        "evaluación inicial",
     form_note:          "Por favor, no incluyas datos personales sensibles.",
+    form_trust:        "Sin compromiso. Sin spam. Respondemos en 24 horas.",
     form_submit:        "Agenda una llamada de 30 minutos →"
   }
 };
